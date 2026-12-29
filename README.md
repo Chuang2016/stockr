@@ -18,6 +18,7 @@
 | 组合优化 | `opt_max_sharpe()`, `opt_min_var()`, `opt_risk_parity()`, `opt_equal()` | 多头组合权重优化 |
 | 参数调优 | `tune_trend()` | 网格搜索 + 前60%训练/后40%验证 |
 | 回测 | `backtest()`, `perf_metrics()`, `sig_trend()` | 信号回测与业绩指标 |
+| ML方向 | `ml_direction()`, `ml_features()`, `stk_index()` | 技术+市场特征逻辑回归预测未来20日涨跌，walk-forward交叉验证（样本外AUC约0.52，弱排序信号） |
 | 可视化 | `plot_stock()` | 价格+均线+布林 / 成交量 / RSI / MACD 四联图 |
 
 ## 安装
